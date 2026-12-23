@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Masque";
+const APP_NAME = "Snakey Dakey";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -13,7 +13,7 @@ export const Route = createRootRoute({
       { title: APP_NAME },
       {
         name: "description",
-        content: "Wear a photo of a face. It tracks your eyes, mouth, and head.",
+        content: "Play a friend on another phone. One code, one arena.",
       },
       { name: "theme-color", content: "#110e0c" },
     ],

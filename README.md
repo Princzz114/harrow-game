@@ -1,3 +1,3 @@
-# Face filter
+# Harrow Game
 
-Wear another face on your camera. The mask follows your eyes, mouth, and jaw, and stays on when you turn to the side.
+Two phones, one arena. One person makes a match and shares the code. The other joins from their own phone. When a round ends, the loser sends a request and the other phone accepts, and both start on the same snakes.

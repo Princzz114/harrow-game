@@ -1,12 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Studio } from "@/components/studio";
+import { SnakeyDakey } from "@/components/snakey-dakey";
 
-export const Route = createFileRoute("/")({ component: Home });
+export const Route = createFileRoute("/")({
+  validateSearch: (search: Record<string, unknown>) => ({
+    join: typeof search.join === "string" ? search.join.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4) : "",
+  }),
+  component: Home,
+});
 
 function Home() {
-  return (
-    <main className="mx-auto flex h-dvh w-full max-w-lg flex-col overflow-hidden bg-bg text-fg">
-      <Studio />
-    </main>
-  );
+  const { join } = Route.useSearch();
+  return <SnakeyDakey initialJoin={join} />;
 }
